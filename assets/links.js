@@ -22,6 +22,14 @@ window.AFFILIATE_CONFIG = {
     // YETI Rambler 30 oz tumbler with MagSlider lid
     "insulated-tumbler": "https://www.amazon.com/dp/B073WK2MP4?tag=cozycornerp05-20",
     // DEWALT flooring knee pads with gel (DWST590014)
-    "gel-knee-pads": "https://www.amazon.com/dp/B0C31NZR3D?tag=cozycornerp05-20"
+    "gel-knee-pads": "https://www.amazon.com/dp/B0C31NZR3D?tag=cozycornerp05-20",
+    // Carhartt A18 knit cuffed beanie
+    "carhartt-beanie": "https://www.amazon.com/dp/B01C3LW2KO?tag=cozycornerp05-20",
+    // LEATHERMAN Wingman multi-tool
+    "leatherman-wingman": "https://www.amazon.com/dp/B005DI0XM4?tag=cozycornerp05-20",
+    // DEWALT 20V MAX drill + impact driver combo (DCK240C2)
+    "dewalt-combo": "https://www.amazon.com/dp/B00IJ0ALYS?tag=cozycornerp05-20",
+    // VIBELITE extendable magnetic pickup flashlight
+    "magnetic-pickup": "https://www.amazon.com/dp/B01HHRDXWK?tag=cozycornerp05-20"
   }
 };

@@ -1,17 +1,27 @@
-// Replace each placeholder URL with the real Amazon SiteStripe link for that product.
-// Update the tag below to your Associate tracking ID. Each pasted URL carries its own tag.
+// Amazon affiliate links (tag: cozycornerp05-20).
+// To swap a product, replace its URL with a SiteStripe link or https://www.amazon.com/dp/ASIN?tag=cozycornerp05-20
 window.AFFILIATE_CONFIG = {
-  tag: "MYTAG-20",
+  tag: "cozycornerp05-20",
   links: {
-    "basin-wrench": "https://www.amazon.com/s?k=basin+wrench&tag=MYTAG-20",
-    "tubing-cutter": "https://www.amazon.com/s?k=copper+tubing+cutter&tag=MYTAG-20",
-    "pipe-wrench": "https://www.amazon.com/s?k=14+inch+pipe+wrench&tag=MYTAG-20",
-    "open-top-tool-bag": "https://www.amazon.com/s?k=16+inch+open+top+tool+bag&tag=MYTAG-20",
-    "closed-top-tool-bag": "https://www.amazon.com/s?k=18+inch+closed+top+tool+bag&tag=MYTAG-20",
-    "tool-backpack": "https://www.amazon.com/s?k=tool+backpack&tag=MYTAG-20",
-    "led-headlamp": "https://www.amazon.com/s?k=rechargeable+LED+headlamp&tag=MYTAG-20",
-    "magnetic-wristband": "https://www.amazon.com/s?k=magnetic+wristband+for+screws&tag=MYTAG-20",
-    "insulated-tumbler": "https://www.amazon.com/s?k=30+oz+insulated+tumbler&tag=MYTAG-20",
-    "gel-knee-pads": "https://www.amazon.com/s?k=gel+knee+pads+for+work&tag=MYTAG-20"
+    // RIDGID 31175 Model 1017 telescoping basin wrench
+    "basin-wrench": "https://www.amazon.com/dp/B0009W6THM?tag=cozycornerp05-20",
+    // RIDGID 32573 Model 118 2-in-1 close quarters tubing cutter
+    "tubing-cutter": "https://www.amazon.com/dp/B003IEPCXA?tag=cozycornerp05-20",
+    // RIDGID 31095 Model 814 14" aluminum straight pipe wrench
+    "pipe-wrench": "https://www.amazon.com/dp/B0000224JE?tag=cozycornerp05-20",
+    // CLC 1529 16" open-top center tray tool bag
+    "open-top-tool-bag": "https://www.amazon.com/dp/B0001ZI4K2?tag=cozycornerp05-20",
+    // DEWALT DG5528 18" closed-top tool bag with molded base
+    "closed-top-tool-bag": "https://www.amazon.com/dp/B001P30BNM?tag=cozycornerp05-20",
+    // DEWALT DWST560102 PRO tool backpack (search link)
+    "tool-backpack": "https://www.amazon.com/s?k=DEWALT+DWST560102+tool+backpack&tag=cozycornerp05-20",
+    // Milwaukee 2111-21 USB rechargeable headlamp
+    "led-headlamp": "https://www.amazon.com/dp/B077PC1JNP?tag=cozycornerp05-20",
+    // RAK magnetic wristband
+    "magnetic-wristband": "https://www.amazon.com/dp/B01HRCU3SW?tag=cozycornerp05-20",
+    // YETI Rambler 30 oz tumbler with MagSlider lid
+    "insulated-tumbler": "https://www.amazon.com/dp/B073WK2MP4?tag=cozycornerp05-20",
+    // DEWALT flooring knee pads with gel (DWST590014)
+    "gel-knee-pads": "https://www.amazon.com/dp/B0C31NZR3D?tag=cozycornerp05-20"
   }
 };

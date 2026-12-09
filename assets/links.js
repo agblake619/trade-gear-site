@@ -23,6 +23,10 @@ window.AFFILIATE_CONFIG = {
     "insulated-tumbler": "https://www.amazon.com/dp/B073WK2MP4?tag=cozycornerp05-20",
     // DEWALT flooring knee pads with gel (DWST590014)
     "gel-knee-pads": "https://www.amazon.com/dp/B0C31NZR3D?tag=cozycornerp05-20",
+    // Klein Tools NCVT3P dual range non-contact voltage tester
+    "voltage-tester": "https://www.amazon.com/dp/B08DQMX7YF?tag=cozycornerp05-20",
+    // Klein Tools 11055 wire stripper and cutter
+    "wire-stripper": "https://www.amazon.com/dp/B00080DPNQ?tag=cozycornerp05-20",
     // Carhartt A18 knit cuffed beanie
     "carhartt-beanie": "https://www.amazon.com/dp/B01C3LW2KO?tag=cozycornerp05-20",
     // LEATHERMAN Wingman multi-tool

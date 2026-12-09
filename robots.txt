@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://agblake619.github.io/trade-gear-site/sitemap.xml

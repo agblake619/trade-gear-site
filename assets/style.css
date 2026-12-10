@@ -108,3 +108,19 @@ ul { padding-inline-start: 1.25rem; }
   color: var(--muted);
   font-size: .875rem;
 }
+
+/* Seen on TikTok */
+.tiktok { padding-block: 1.25rem .5rem; }
+.tiktok > h2 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.25rem); }
+.tt-intro { margin: .25rem 0 1rem; color: var(--muted); }
+.tt-list { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.tt-card {
+  display: flex; flex-direction: column; gap: .5rem;
+  padding: 1rem; background: var(--card);
+  border: 1px solid #414141; border-left: 4px solid var(--yellow);
+}
+.tt-latest { grid-column: 1 / -1; border: 2px solid var(--yellow); }
+.tt-card h3 { margin: 0 0 .25rem; font-size: 1.25rem; }
+.tt-label { margin: 0; color: var(--yellow); font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
+.tt-btn { margin-top: 0; }
+.tt-more { font-size: .9rem; font-weight: 700; }

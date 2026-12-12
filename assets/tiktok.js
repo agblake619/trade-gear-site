@@ -9,6 +9,9 @@ window.TIKTOK_VIDEOS = [
   { date: "2026-12-10", title: "The headlamp every tradesman needs", products: ["led-headlamp"] },
   { date: "2026-12-11", title: "Stocking stuffers he'll actually use", products: ["magnetic-wristband", "magnetic-pickup", "carhartt-beanie", "led-headlamp", "insulated-tumbler"], guide: "stocking-stuffers-for-contractors.html" },
   { date: "2026-12-12", title: "The hat every tradesman wears", products: ["carhartt-beanie"] },
+  { date: "2026-12-12", title: "No more cables: the magnetic power bank", products: ["magnetic-power-bank"], guide: "cool-finds.html" },
+  { date: "2026-12-12", title: "Check every hotel room before you unpack", products: ["camera-detector"], guide: "cool-finds.html" },
+  { date: "2026-12-12", title: "The jar opener every grandparent needs", products: ["jar-opener"], guide: "cool-finds.html" },
   { date: "2026-12-13", title: "A whole toolbox in his pocket", products: ["leatherman-wingman"] },
   { date: "2026-12-14", title: "The big gift: drill + impact driver kit", products: ["dewalt-combo"] },
   { date: "2026-12-15", title: "Grab dropped screws (with a light)", products: ["magnetic-pickup"] },
@@ -38,7 +41,10 @@ window.PRODUCT_NAMES = {
   "carhartt-beanie": "Carhartt knit beanie",
   "leatherman-wingman": "Leatherman Wingman multi-tool",
   "dewalt-combo": "DEWALT 20V drill + impact kit",
-  "magnetic-pickup": "Magnetic pickup tool with light"
+  "magnetic-pickup": "Magnetic pickup tool with light",
+  "jar-opener": "Electric jar opener",
+  "camera-detector": "Hidden camera detector",
+  "magnetic-power-bank": "Magnetic power bank for iPhone"
 };
 
 document.addEventListener("DOMContentLoaded", () => {

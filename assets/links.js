@@ -34,6 +34,12 @@ window.AFFILIATE_CONFIG = {
     // DEWALT 20V MAX drill + impact driver combo (DCK240C2)
     "dewalt-combo": "https://www.amazon.com/dp/B00IJ0ALYS?tag=cozycornerp05-20",
     // VIBELITE extendable magnetic pickup flashlight
-    "magnetic-pickup": "https://www.amazon.com/dp/B01HHRDXWK?tag=cozycornerp05-20"
+    "magnetic-pickup": "https://www.amazon.com/dp/B01HHRDXWK?tag=cozycornerp05-20",
+    // KITCHENMUH electric jar opener
+    "jar-opener": "https://www.amazon.com/dp/B07P1SKJV4?tag=cozycornerp05-20",
+    // Hidden camera detector / RF and GPS tracker finder
+    "camera-detector": "https://www.amazon.com/dp/B0G47NPBRC?tag=cozycornerp05-20",
+    // 5000mAh slim magnetic power bank for iPhone (MagSafe-compatible)
+    "magnetic-power-bank": "https://www.amazon.com/dp/B0HMKPPM6V?tag=cozycornerp05-20"
   }
 };

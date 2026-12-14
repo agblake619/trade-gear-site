@@ -60,6 +60,43 @@ document.addEventListener("DOMContentLoaded", () => {
   const d = new Date();
   const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 
+// Product thumbnails next to matching shopping/download links (hrefs and order unchanged).
+setTimeout(()=>{
+const thumbs=[
+["DEWALT 20V drill + impact kit","assets/products/drill-impact-kit.jpg","Illustrative picture of a drill and impact driver kit"],
+["RAK magnetic wristband","assets/products/magnetic-wristband.jpg","Illustrative picture of a magnetic wristband"],
+["Milwaukee rechargeable headlamp","assets/products/rechargeable-headlamp.jpg","Illustrative picture of a rechargeable headlamp"],
+["Carhartt knit beanie","assets/products/knit-beanie.jpg","Illustrative picture of a knit beanie"],
+["Leatherman Wingman multi-tool","assets/products/folding-multitool.jpg","Illustrative picture of a folding multi-tool"],
+["Klein voltage tester","assets/products/voltage-tester.jpg","Illustrative picture of a voltage tester"],
+["DEWALT gel knee pads","assets/products/gel-knee-pads.jpg","Illustrative picture of gel knee pads"],
+["4571848474","assets/products/blueprintdeck-bundle.jpg","Illustrative picture of the Contractor Business Templates Bundle"],
+["4571687741","assets/products/blueprintdeck-starter.jpg","Illustrative picture of the Contractor Business Starter Kit"],
+["4571687014","assets/products/free-invoice-template.jpg","Illustrative picture of a free contractor invoice template"],
+["Browse all templates","assets/products/blueprintdeck-shop.jpg","Illustrative picture of BlueprintDeck contractor templates"]
+];
+document.querySelectorAll("a").forEach(a=>{
+if(a.dataset.thumb)return;
+const hit=thumbs.find(t=>a.textContent.includes(t[0])||a.href.includes(t[0]));
+if(!hit)return;
+a.dataset.thumb="1";
+const label=a.textContent.trim();
+const img=document.createElement("img");
+img.src=hit[1];img.alt=hit[2];img.className="product-thumb";img.loading="lazy";img.width=56;img.height=56;
+const span=document.createElement("span");
+span.className="product-link-text";span.textContent=label;
+a.textContent="";a.append(img,span);
+a.classList.add(hit[0]==="Browse all templates"?"product-link-inline":"product-link");
+});
+const sub=document.querySelector(".tt-sub");
+if(!document.querySelector(".thumb-disclosure")){
+const p=document.createElement("p");
+p.className="tt-sub thumb-disclosure";
+p.textContent="Product pictures are illustrative demo images, not exact manufacturer photos.";
+if(sub)sub.after(p);else{const box=document.getElementById("tiktok-list");if(box)box.before(p);}
+}
+});
+
   const videos = window.TIKTOK_VIDEOS
     .map((v, i) => ({ ...v, i }))
     .filter(v => v.date <= today)

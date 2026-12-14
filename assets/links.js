@@ -16,7 +16,7 @@ window.AFFILIATE_CONFIG = {
     // DEWALT DWST560102 PRO tool backpack (search link)
     "tool-backpack": "https://www.amazon.com/s?k=DEWALT+DWST560102+tool+backpack&tag=cozycornerp05-20",
     // Milwaukee 2111-21 USB rechargeable headlamp
-    "led-headlamp": "https://www.amazon.com/dp/B077PC1JNP?tag=cozycornerp05-20",
+    "led-headlamp": "https://www.amazon.com/dp/B0CCBX2MY4?tag=cozycornerp05-20",
     // RAK magnetic wristband
     "magnetic-wristband": "https://www.amazon.com/dp/B01HRCU3SW?tag=cozycornerp05-20",
     // YETI Rambler 30 oz tumbler with MagSlider lid

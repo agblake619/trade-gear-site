@@ -70,9 +70,9 @@ const thumbs=[
 ["Leatherman Wingman multi-tool","assets/products/folding-multitool.jpg","Illustrative picture of a folding multi-tool"],
 ["Klein voltage tester","assets/products/voltage-tester.jpg","Illustrative picture of a voltage tester"],
 ["DEWALT gel knee pads","assets/products/gel-knee-pads.jpg","Illustrative picture of gel knee pads"],
-["4571848474","assets/products/blueprintdeck-bundle.jpg","Illustrative picture of the Contractor Business Templates Bundle"],
-["4571687741","assets/products/blueprintdeck-starter.jpg","Illustrative picture of the Contractor Business Starter Kit"],
-["4571687014","assets/products/free-invoice-template.jpg","Illustrative picture of a free contractor invoice template"],
+["4635331130","assets/products/blueprintdeck-bundle.jpg","Illustrative picture of the Contractor Business Templates Bundle"],
+["4635276327","assets/products/blueprintdeck-starter.jpg","Illustrative picture of the Contractor Business Starter Kit"],
+["free-contractor-invoice.zip","assets/products/free-invoice-template.jpg","Illustrative picture of a free contractor invoice template"],
 ["Browse all templates","assets/products/blueprintdeck-shop.jpg","Illustrative picture of BlueprintDeck contractor templates"]
 ];
 document.querySelectorAll("a").forEach(a=>{

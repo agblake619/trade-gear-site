@@ -124,3 +124,4 @@ ul { padding-inline-start: 1.25rem; }
 .tt-label { margin: 0; color: var(--yellow); font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
 .tt-btn { margin-top: 0; }
 .tt-more { font-size: .9rem; font-weight: 700; }
+.product-link{display:flex!important;align-items:center;gap:.75rem;text-align:left!important}.product-thumb{width:56px;height:56px;object-fit:cover;border-radius:10px;flex:0 0 auto}.product-link-text{flex:1 1 auto;text-align:center;overflow-wrap:anywhere}.product-link-inline{display:inline-flex;align-items:center;gap:.75rem}@media (max-width:480px){.product-thumb{width:48px;height:48px}}

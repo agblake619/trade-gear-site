@@ -19,7 +19,7 @@ window.TIKTOK_VIDEOS = [
   { date: "2026-12-13", title: "Working in the dark? Hands-free headlamp", products: ["led-headlamp"] },
   { date: "2026-12-13", title: "Stop dropping screws off the ladder", products: ["magnetic-wristband"] },
   { date: "2026-12-14", title: "The big gift: drill + impact driver kit", products: ["dewalt-combo"] },
-  { date: "2026-12-15", title: "Grab dropped screws (with a light)", products: ["magnetic-pickup"] },
+  { date: "2026-12-15", title: "Contractor Estimate Template — totals, tax & deposit calculate", products: [], shop: { label: "Contractor Estimate Template → BlueprintDeck on Etsy", url: "https://blueprintdeck.etsy.com" } },
   { date: "2026-12-16", title: "Top 5 Christmas gifts for tradesmen", products: ["carhartt-beanie", "leatherman-wingman", "dewalt-combo", "magnetic-pickup", "magnetic-wristband"], guide: "christmas-gifts.html" },
   { date: "2026-12-17", title: "Gifts for the plumber in your life", products: ["led-headlamp", "basin-wrench", "tubing-cutter", "gel-knee-pads", "magnetic-pickup", "leatherman-wingman"], guide: "best-gifts-for-plumbers.html" },
   { date: "2026-12-18", title: "Gifts for the electrician in your life", products: ["voltage-tester", "wire-stripper", "led-headlamp", "leatherman-wingman", "magnetic-wristband", "dewalt-combo"], guide: "gifts-for-electricians.html" },
@@ -124,6 +124,17 @@ if(sub)sub.after(p);else{const box=document.getElementById("tiktok-list");if(box
       a.rel = "sponsored nofollow noopener";
       a.target = "_blank";
       a.textContent = `${names[key] ?? key} → Amazon`;
+      a.addEventListener("click", () => window.goatcounter?.count?.({ path: `click-${key}`, title: names[key] ?? key, event: true, no_session: true }));
+      card.append(a);
+    }
+
+    if (video.shop) {
+      const a = document.createElement("a");
+      a.className = "btn-amazon tt-btn";
+      a.href = video.shop.url;
+      a.rel = "noopener";
+      a.target = "_blank";
+      a.textContent = video.shop.label;
       card.append(a);
     }
 

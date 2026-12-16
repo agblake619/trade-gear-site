@@ -35,6 +35,8 @@ window.AFFILIATE_CONFIG = {
     "dewalt-combo": "https://www.amazon.com/dp/B00IJ0ALYS?tag=cozycornerp05-20",
     // VIBELITE extendable magnetic pickup flashlight
     "magnetic-pickup": "https://link.amazon/B090U2mGg",
+    // Magnetic bit holder / screw holder bit (Andre supplied link)
+    "magnetic-bit-holder": "https://link.amazon/B0gFoVvLk",
     // KITCHENMUH electric jar opener
     "jar-opener": "https://www.amazon.com/dp/B07P1SKJV4?tag=cozycornerp05-20",
     // Hidden camera detector / RF and GPS tracker finder

@@ -37,6 +37,8 @@ window.AFFILIATE_CONFIG = {
     "magnetic-pickup": "https://link.amazon/B090U2mGg",
     // Magnetic bit holder / screw holder bit (Andre supplied link)
     "magnetic-bit-holder": "https://link.amazon/B0gFoVvLk",
+    // Right-angle drill attachment (Andre supplied link)
+    "right-angle-drill-attachment": "https://link.amazon/B04Gk06IG",
     // KITCHENMUH electric jar opener
     "jar-opener": "https://www.amazon.com/dp/B07P1SKJV4?tag=cozycornerp05-20",
     // Hidden camera detector / RF and GPS tracker finder

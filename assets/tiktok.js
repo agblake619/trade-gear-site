@@ -26,6 +26,7 @@ window.TIKTOK_VIDEOS = [
   { date: "2026-12-17", title: "Gifts for the plumber in your life", products: ["led-headlamp", "basin-wrench", "tubing-cutter", "gel-knee-pads", "magnetic-pickup", "leatherman-wingman"], guide: "best-gifts-for-plumbers.html" },
   { date: "2026-12-17", title: "Tight Spots? Right-Angle Drill Attachment", products: ["right-angle-drill-attachment"] },
   { date: "2026-12-18", title: "Gifts for the electrician in your life", products: ["voltage-tester", "wire-stripper", "led-headlamp", "leatherman-wingman", "magnetic-wristband", "dewalt-combo"], guide: "gifts-for-electricians.html" },
+  { date: "2026-12-18", title: "Strip, crimp, done: Multi-Function Wire Stripper", products: ["multi-function-wire-stripper"] },
   { date: "2026-12-19", title: "Stocking stuffers: real tools, not junk", products: ["magnetic-wristband", "magnetic-pickup", "carhartt-beanie", "led-headlamp", "insulated-tumbler"], guide: "stocking-stuffers-for-contractors.html" },
   { date: "2026-12-20", title: "3 gifts he doesn't have yet", products: ["magnetic-wristband", "magnetic-pickup", "insulated-tumbler"], guide: "christmas-gifts.html" },
   { date: "2026-12-21", title: "Small gift or big gift?", products: ["magnetic-pickup", "dewalt-combo"], guide: "christmas-gifts.html" },
@@ -52,6 +53,7 @@ window.PRODUCT_NAMES = {
   "magnetic-pickup": "Magnetic pickup tool with light",
   "magnetic-bit-holder": "Magnetic bit holder / screw holder bit",
   "right-angle-drill-attachment": "Right-angle drill attachment",
+  "multi-function-wire-stripper": "Multi-Function Wire Stripper",
   "jar-opener": "Electric jar opener",
   "camera-detector": "Hidden camera detector",
   "magnetic-power-bank": "Magnetic power bank for iPhone"

@@ -41,6 +41,8 @@ window.AFFILIATE_CONFIG = {
     "right-angle-drill-attachment": "https://link.amazon/B04Gk06IG",
     // Multi-function wire stripper (Andre supplied link)
     "multi-function-wire-stripper": "https://link.amazon/B0bqAZavt",
+    // Drywall repair patch kit - SiliMax Wall Repair Pro (Andre supplied link)
+    "drywall-patch-kit": "https://link.amazon/B0cl4806t",
     // KITCHENMUH electric jar opener
     "jar-opener": "https://www.amazon.com/dp/B07P1SKJV4?tag=cozycornerp05-20",
     // Hidden camera detector / RF and GPS tracker finder

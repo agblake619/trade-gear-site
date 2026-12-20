@@ -47,6 +47,10 @@ window.AFFILIATE_CONFIG = {
     "stud-finder": "https://link.amazon/B090nBgac",
     // REXBETI Professional knee pads (Andre supplied link 2026-12-20, knee-pad remake)
     "rexbeti-knee-pads": "https://link.amazon/B026eCPVr",
+
+ // MILESEEY Laser Measure D5-229FT (Andre supplied link 2026-12-20)
+
+"laser-measure": "https://link.amazon/B00c4Ach1",
     // KITCHENMUH electric jar opener
     "jar-opener": "https://www.amazon.com/dp/B07P1SKJV4?tag=cozycornerp05-20",
     // Hidden camera detector / RF and GPS tracker finder

@@ -34,7 +34,8 @@ window.TIKTOK_VIDEOS = [
   { date: "2026-12-22", title: "3 last-minute gifts for him", products: ["carhartt-beanie", "leatherman-wingman", "magnetic-pickup"], guide: "christmas-gifts.html" },
   { date: "2026-12-23", title: "Last call: top 5 gifts for tradesmen", products: ["carhartt-beanie", "leatherman-wingman", "dewalt-combo", "magnetic-pickup", "magnetic-wristband"], guide: "christmas-gifts.html" },
   { date: "2026-12-20", title: "No More Guessing? JAXWQ Stud Finder Wall Scanner", products: ["stud-finder"] },
-  { date: "2026-12-20", title: "Your knees will thank you by Friday — REXBETI Knee Pads", products: ["rexbeti-knee-pads"] }
+  { date: "2026-12-20", title: "Your knees will thank you by Friday — REXBETI Knee Pads", products: ["rexbeti-knee-pads"] },
+  { date: "2026-12-20", title: "Feet and Inches, Not Decimals: MILESEEY Laser Measure", products: ["laser-measure"] }
 ];
 
 window.PRODUCT_NAMES = {
@@ -60,6 +61,7 @@ window.PRODUCT_NAMES = {
   "drywall-patch-kit": "SiliMax Wall Repair Pro Kit",
   "stud-finder": "JAXWQ Stud Finder Wall Scanner",
   "rexbeti-knee-pads": "REXBETI Knee Pads",
+  "laser-measure": "MILESEEY Laser Measure",
   "jar-opener": "Electric jar opener",
   "camera-detector": "Hidden camera detector",
   "magnetic-power-bank": "Magnetic power bank for iPhone"

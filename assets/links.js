@@ -45,6 +45,8 @@ window.AFFILIATE_CONFIG = {
     "drywall-patch-kit": "https://link.amazon/B0cl4806t",
     // JAXWQ Stud Finder Wall Scanner (Andre supplied link 2026-12-19)
     "stud-finder": "https://link.amazon/B090nBgac",
+    // REXBETI Professional knee pads (Andre supplied link 2026-12-20, knee-pad remake)
+    "rexbeti-knee-pads": "https://link.amazon/B026eCPVr",
     // KITCHENMUH electric jar opener
     "jar-opener": "https://www.amazon.com/dp/B07P1SKJV4?tag=cozycornerp05-20",
     // Hidden camera detector / RF and GPS tracker finder

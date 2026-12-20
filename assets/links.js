@@ -43,6 +43,8 @@ window.AFFILIATE_CONFIG = {
     "multi-function-wire-stripper": "https://link.amazon/B0bqAZavt",
     // Drywall repair patch kit - SiliMax Wall Repair Pro (Andre supplied link)
     "drywall-patch-kit": "https://link.amazon/B0cl4806t",
+    // JAXWQ Stud Finder Wall Scanner (Andre supplied link 2026-12-19)
+    "stud-finder": "https://link.amazon/B090nBgac",
     // KITCHENMUH electric jar opener
     "jar-opener": "https://www.amazon.com/dp/B07P1SKJV4?tag=cozycornerp05-20",
     // Hidden camera detector / RF and GPS tracker finder

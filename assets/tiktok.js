@@ -32,7 +32,8 @@ window.TIKTOK_VIDEOS = [
   { date: "2026-12-20", title: "3 gifts he doesn't have yet", products: ["magnetic-wristband", "magnetic-pickup", "insulated-tumbler"], guide: "christmas-gifts.html" },
   { date: "2026-12-21", title: "Small gift or big gift?", products: ["magnetic-pickup", "dewalt-combo"], guide: "christmas-gifts.html" },
   { date: "2026-12-22", title: "3 last-minute gifts for him", products: ["carhartt-beanie", "leatherman-wingman", "magnetic-pickup"], guide: "christmas-gifts.html" },
-  { date: "2026-12-23", title: "Last call: top 5 gifts for tradesmen", products: ["carhartt-beanie", "leatherman-wingman", "dewalt-combo", "magnetic-pickup", "magnetic-wristband"], guide: "christmas-gifts.html" }
+  { date: "2026-12-23", title: "Last call: top 5 gifts for tradesmen", products: ["carhartt-beanie", "leatherman-wingman", "dewalt-combo", "magnetic-pickup", "magnetic-wristband"], guide: "christmas-gifts.html" },
+  { date: "2026-12-20", title: "No More Guessing? JAXWQ Stud Finder Wall Scanner", products: ["stud-finder"] }
 ];
 
 window.PRODUCT_NAMES = {
@@ -56,6 +57,7 @@ window.PRODUCT_NAMES = {
   "right-angle-drill-attachment": "Right-angle drill attachment",
   "multi-function-wire-stripper": "Multi-Function Wire Stripper",
   "drywall-patch-kit": "SiliMax Wall Repair Pro Kit",
+  "stud-finder": "JAXWQ Stud Finder Wall Scanner",
   "jar-opener": "Electric jar opener",
   "camera-detector": "Hidden camera detector",
   "magnetic-power-bank": "Magnetic power bank for iPhone"

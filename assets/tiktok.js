@@ -35,7 +35,8 @@ window.TIKTOK_VIDEOS = [
   { date: "2026-12-23", title: "Last call: top 5 gifts for tradesmen", products: ["carhartt-beanie", "leatherman-wingman", "dewalt-combo", "magnetic-pickup", "magnetic-wristband"], guide: "christmas-gifts.html" },
   { date: "2026-12-20", title: "No More Guessing? JAXWQ Stud Finder Wall Scanner", products: ["stud-finder"] },
   { date: "2026-12-20", title: "Your knees will thank you by Friday — REXBETI Knee Pads", products: ["rexbeti-knee-pads"] },
-  { date: "2026-12-20", title: "Feet and Inches, Not Decimals: MILESEEY Laser Measure", products: ["laser-measure"] }
+  { date: "2026-12-20", title: "Feet and Inches, Not Decimals: MILESEEY Laser Measure", products: ["laser-measure"] },
+  { date: "2026-12-21", title: "Length Times Width: MILESEEY Laser Measure Does the Area", products: ["laser-measure"] }
 ];
 
 window.PRODUCT_NAMES = {

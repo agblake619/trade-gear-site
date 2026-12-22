@@ -51,6 +51,7 @@ window.AFFILIATE_CONFIG = {
  // MILESEEY Laser Measure D5-229FT (Andre supplied link 2026-12-20)
 
 "laser-measure": "https://link.amazon/B00c4Ach1",
+"square-holder": "https://link.amazon/B0hMCUzsx",
     // KITCHENMUH electric jar opener
     "jar-opener": "https://www.amazon.com/dp/B07P1SKJV4?tag=cozycornerp05-20",
     // Hidden camera detector / RF and GPS tracker finder

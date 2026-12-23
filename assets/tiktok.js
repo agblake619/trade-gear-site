@@ -37,7 +37,8 @@ window.TIKTOK_VIDEOS = [
   { date: "2026-12-20", title: "Your knees will thank you by Friday — REXBETI Knee Pads", products: ["rexbeti-knee-pads"] },
   { date: "2026-12-20", title: "Feet and Inches, Not Decimals: MILESEEY Laser Measure", products: ["laser-measure"] },
   { date: "2026-12-21", title: "Length Times Width: MILESEEY Laser Measure Does the Area", products: ["laser-measure"] },
-  { date: "2026-12-22", title: "Square on Your Hip, Not on the Floor: Holstery SquareMaster Pro", products: ["square-holder"] }
+  { date: "2026-12-22", title: "Square on Your Hip, Not on the Floor: Holstery SquareMaster Pro", products: ["square-holder"] },
+  { date: "2026-12-23", title: "Working in the Dark? LHOTSE LED Work Light", products: ["led-work-light"] }
 ];
 
 window.PRODUCT_NAMES = {
@@ -67,7 +68,8 @@ window.PRODUCT_NAMES = {
   "square-holder": "Holstery SquareMaster Pro",
   "jar-opener": "Electric jar opener",
   "camera-detector": "Hidden camera detector",
-  "magnetic-power-bank": "Magnetic power bank for iPhone"
+  "magnetic-power-bank": "Magnetic power bank for iPhone",
+  "led-work-light": "LHOTSE 2-Pack Rechargeable LED Work Light"
 };
 
 document.addEventListener("DOMContentLoaded", () => {

@@ -52,6 +52,8 @@ window.AFFILIATE_CONFIG = {
 
 "laser-measure": "https://link.amazon/B00c4Ach1",
 "square-holder": "https://link.amazon/B0hMCUzsx",
+    // LHOTSE 2-Pack Rechargeable LED Work Light (Andre supplied link 2026-12-22)
+    "led-work-light": "https://link.amazon/B08BKsWgK",
     // KITCHENMUH electric jar opener
     "jar-opener": "https://www.amazon.com/dp/B07P1SKJV4?tag=cozycornerp05-20",
     // Hidden camera detector / RF and GPS tracker finder

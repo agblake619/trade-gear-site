@@ -39,6 +39,7 @@ window.TIKTOK_VIDEOS = [
   { date: "2026-12-21", title: "Length Times Width: MILESEEY Laser Measure Does the Area", products: ["laser-measure"] },
   { date: "2026-12-22", title: "Square on Your Hip, Not on the Floor: Holstery SquareMaster Pro", products: ["square-holder"] },
   { date: "2026-12-23", title: "Working in the Dark? LHOTSE LED Work Light", products: ["led-work-light"] }
+  { date: "2026-12-24", title: "Swap Bits, Not Drivers? Klein Tools 11-in-1 Screwdriver", products: ["klein-11-in-1-screwdriver"] }
 ];
 
 window.PRODUCT_NAMES = {
@@ -69,7 +70,8 @@ window.PRODUCT_NAMES = {
   "jar-opener": "Electric jar opener",
   "camera-detector": "Hidden camera detector",
   "magnetic-power-bank": "Magnetic power bank for iPhone",
-  "led-work-light": "LHOTSE 2-Pack Rechargeable LED Work Light"
+  "led-work-light": "LHOTSE 2-Pack Rechargeable LED Work Light",
+  "klein-11-in-1-screwdriver": "Klein Tools 11-in-1 Screwdriver"
 };
 
 document.addEventListener("DOMContentLoaded", () => {

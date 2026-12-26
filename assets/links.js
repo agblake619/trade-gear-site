@@ -61,6 +61,32 @@ window.AFFILIATE_CONFIG = {
     // Hidden camera detector / RF and GPS tracker finder
     "camera-detector": "https://www.amazon.com/dp/B0G47NPBRC?tag=cozycornerp05-20",
     // 5000mAh slim magnetic power bank for iPhone (MagSafe-compatible)
-    "magnetic-power-bank": "https://www.amazon.com/dp/B0HMKPPM6V?tag=cozycornerp05-20"
+    "magnetic-power-bank": "https://www.amazon.com/dp/B0HMKPPM6V?tag=cozycornerp05-20",
+    // NOCO Boost GB40 1000A lithium jump starter
+    "noco-gb40-jump-starter": "https://www.amazon.com/dp/B015TKUPIC?tag=cozycornerp05-20",
+    // Rhino USA Retractable Ratchet Straps, 1 inch x 10 ft, 4-pack
+    "rhino-retractable-straps": "https://www.amazon.com/dp/B0942BQ81N?tag=cozycornerp05-20",
+    // TOPDON BT200 12V/24V battery, cranking and charging tester
+    "topdon-bt200-battery-tester": "https://www.amazon.com/dp/B08CMPY86M?tag=cozycornerp05-20",
+    // ComfiLife Gel Enhanced seat cushion
+    "comfilife-seat-cushion": "https://www.amazon.com/dp/B014F18ZGU?tag=cozycornerp05-20",
+    // HOTLOGIC Mini heated lunch box, 12V car version
+    "hotlogic-mini-12v": "https://www.amazon.com/dp/B074TZKCCV?tag=cozycornerp05-20",
+    // Stalwart 12V heated car blanket, black plaid
+    "stalwart-heated-blanket": "https://www.amazon.com/dp/B006A1PGDE?tag=cozycornerp05-20",
+    // AstroAI L7 cordless tire inflator, 150 PSI
+    "astroai-l7-tire-inflator": "https://www.amazon.com/dp/B0CS3B7MD8?tag=cozycornerp05-20",
+    // Solary SD302 automotive smoke machine leak detector
+    "solary-smoke-machine": "https://www.amazon.com/dp/B0C7MKZPK3?tag=cozycornerp05-20",
+    // ANCEL AD410 enhanced OBD2 scanner
+    "ancel-ad410-obd2-scanner": "https://www.amazon.com/dp/B071FSNL73?tag=cozycornerp05-20",
+    // DEPSTECH DS300 dual-lens borescope with 4.3 inch screen
+    "depstech-borescope": "https://www.amazon.com/dp/B0928Q3T42?tag=cozycornerp05-20",
+    // Milwaukee M12 2457-21 cordless 3/8 inch ratchet kit
+    "milwaukee-m12-ratchet-kit": "https://www.amazon.com/dp/B006GKFWSS?tag=cozycornerp05-20",
+    // TOPDON BT100 12V battery tester
+    "topdon-bt100-battery-tester": "https://www.amazon.com/dp/B07Z67MMGC?tag=cozycornerp05-20",
+    // GEARWRENCH Bolt Biter 15 pc impact extraction socket set 84783
+    "gearwrench-bolt-biter": "https://www.amazon.com/dp/B07PMTQQ4G?tag=cozycornerp05-20"
   }
 };

@@ -71,7 +71,9 @@ window.PRODUCT_NAMES = {
   "camera-detector": "Hidden camera detector",
   "magnetic-power-bank": "Magnetic power bank for iPhone",
   "led-work-light": "LHOTSE 2-Pack Rechargeable LED Work Light",
-  "klein-11-in-1-screwdriver": "Klein Tools 11-in-1 Screwdriver"
+  "klein-11-in-1-screwdriver": "Klein Tools 11-in-1 Screwdriver",
+  "contour-gauge": "Feely 12-inch Contour Gauge",
+  "klein-clamp-meter": "Klein Tools CL800 Clamp Meter"
 };
 
 document.addEventListener("DOMContentLoaded", () => {

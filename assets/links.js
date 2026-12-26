@@ -87,6 +87,10 @@ window.AFFILIATE_CONFIG = {
     // TOPDON BT100 12V battery tester
     "topdon-bt100-battery-tester": "https://www.amazon.com/dp/B07Z67MMGC?tag=cozycornerp05-20",
     // GEARWRENCH Bolt Biter 15 pc impact extraction socket set 84783
-    "gearwrench-bolt-biter": "https://www.amazon.com/dp/B07PMTQQ4G?tag=cozycornerp05-20"
+    "gearwrench-bolt-biter": "https://www.amazon.com/dp/B07PMTQQ4G?tag=cozycornerp05-20",
+    // Feely 12-inch contour gauge (Andre supplied link 2026-12-25, QUEUE #11)
+    "contour-gauge": "https://link.amazon/B0jlzMHm1",
+    // Klein Tools CL800 digital clamp meter (ASIN from commission ranking 2026-12-24)
+    "klein-clamp-meter": "https://www.amazon.com/dp/B019CY4FB4?tag=cozycornerp05-20"
   }
 };

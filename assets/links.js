@@ -91,6 +91,10 @@ window.AFFILIATE_CONFIG = {
     // Feely 12-inch contour gauge (Andre supplied link 2026-12-25, QUEUE #11)
     "contour-gauge": "https://link.amazon/B0jlzMHm1",
     // Klein Tools CL800 digital clamp meter (ASIN from commission ranking 2026-12-24)
-    "klein-clamp-meter": "https://www.amazon.com/dp/B019CY4FB4?tag=cozycornerp05-20"
+    "klein-clamp-meter": "https://www.amazon.com/dp/B019CY4FB4?tag=cozycornerp05-20",
+    // Klein Tools RT210 GFCI outlet tester (week of Dec 28, 2026 scan pick, approved Dec 28)
+    "klein-rt210": "https://www.amazon.com/dp/B01AKX8L0M?tag=cozycornerp05-20",
+    // Fanttik D2 pocket green beam laser level (week of Dec 28, 2026 scan pick, approved Dec 28)
+    "fanttik-d2": "https://www.amazon.com/dp/B0CFF83CWW?tag=cozycornerp05-20"
   }
 };

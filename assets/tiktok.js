@@ -42,7 +42,8 @@ window.TIKTOK_VIDEOS = [
   { date: "2026-12-24", title: "Swap Bits, Not Drivers? Klein Tools 11-in-1 Screwdriver", products: ["klein-11-in-1-screwdriver"] },
   { date: "2026-12-26", title: "Contour Gauge Copies Any Shape — Feely 12-inch Contour Gauge", products: ["contour-gauge"] },
   { date: "2026-12-27", title: "Working in the Dark? Milwaukee USB Rechargeable Headlamp", products: ["led-headlamp"] },
-  { date: "2026-12-28", title: "Stop Dropping Screws \u2014 RAK Magnetic Wristband", products: ["magnetic-wristband"] }
+  { date: "2026-12-28", title: "Stop Dropping Screws \u2014 RAK Magnetic Wristband", products: ["magnetic-wristband"] },
+  { date: "2026-12-29", title: "Low Tire on the Job? AstroAI L7 Tire Inflator \u2014 $22.99", products: ["astroai-l7-tire-inflator"] }
 ];
 
 window.PRODUCT_NAMES = {
@@ -76,7 +77,8 @@ window.PRODUCT_NAMES = {
   "led-work-light": "LHOTSE 2-Pack Rechargeable LED Work Light",
   "klein-11-in-1-screwdriver": "Klein Tools 11-in-1 Screwdriver",
   "contour-gauge": "Feely 12-inch Contour Gauge",
-  "klein-clamp-meter": "Klein Tools CL800 Clamp Meter"
+  "klein-clamp-meter": "Klein Tools CL800 Clamp Meter",
+  "astroai-l7-tire-inflator": "AstroAI L7 Tire Inflator"
 };
 
 document.addEventListener("DOMContentLoaded", () => {

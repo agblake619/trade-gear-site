@@ -44,7 +44,8 @@ window.TIKTOK_VIDEOS = [
   { date: "2026-12-27", title: "Working in the Dark? Milwaukee USB Rechargeable Headlamp", products: ["led-headlamp"] },
   { date: "2026-12-28", title: "Stop Dropping Screws \u2014 RAK Magnetic Wristband", products: ["magnetic-wristband"] },
   { date: "2026-12-29", title: "Low Tire on the Job? AstroAI L7 Tire Inflator \u2014 $22.99", products: ["astroai-l7-tire-inflator"] },
-  { date: "2026-12-30", title: "Outlet Wired Wrong? Klein Tools RT210 Outlet Tester \u2014 $10.98", products: ["klein-rt210"] }
+  { date: "2026-12-30", title: "Outlet Wired Wrong? Klein Tools RT210 Outlet Tester \u2014 $10.98", products: ["klein-rt210"] },
+  { date: "2026-12-31", title: "Crooked Lines? Fanttik D2 Pocket Green Beam Laser Level", products: ["fanttik-d2"] }
 ];
 
 window.PRODUCT_NAMES = {
@@ -80,7 +81,8 @@ window.PRODUCT_NAMES = {
   "contour-gauge": "Feely 12-inch Contour Gauge",
   "klein-clamp-meter": "Klein Tools CL800 Clamp Meter",
   "astroai-l7-tire-inflator": "AstroAI L7 Tire Inflator",
-  "klein-rt210": "Klein Tools RT210 Outlet Tester"
+  "klein-rt210": "Klein Tools RT210 Outlet Tester",
+  "fanttik-d2": "Fanttik D2 Pocket Green Beam Laser Level"
 };
 
 document.addEventListener("DOMContentLoaded", () => {

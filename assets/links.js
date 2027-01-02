@@ -97,6 +97,8 @@ window.AFFILIATE_CONFIG = {
     // Fanttik D2 pocket green beam laser level (week of Dec 28, 2026 scan pick, approved Dec 28)
     "fanttik-d2": "https://www.amazon.com/dp/B0CFF83CWW?tag=cozycornerp05-20",
     // Teslong Articulating Borescope (Andre supplied link 2026-12-31)
-    "teslong-borescope": "https://link.amazon/B0hInowf1"
+    "teslong-borescope": "https://link.amazon/B0hInowf1",
+    // Klein Tools ET310 AC Circuit Breaker Finder (Andre supplied link 2027-01-01)
+    "klein-et310": "https://link.amazon/B0eWMCyBK"
   }
 };
